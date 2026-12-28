@@ -16,3 +16,4 @@ models:
       - tool_use
     defaultCompletionOptions:
       maxTokens: 8000
+      reasoning: false
