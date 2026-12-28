@@ -1,7 +1,7 @@
 {
   "name": "Curso Las Heras · Mi primera app",
-  // Imagen universal: GitHub ya la tiene guardada, así el Codespace arranca más rápido. Trae Node.js.
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  // Imagen liviana de Node.js (la universal no lograba conectar)
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
   "hostRequirements": { "cpus": 2 },
 
   // Se instala una sola vez, cuando se crea el Codespace
