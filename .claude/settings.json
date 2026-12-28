@@ -1,8 +1,0 @@
-{
-  "model": "haiku",
-  "apiKeyHelper": "echo curso-0Bxtcdq9Zf-YZrCeOg_2Td94",
-  "env": {
-    "ANTHROPIC_BASE_URL": "https://curso-ia-lasheras.facundo-b-mendez.workers.dev",
-    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
-  }
-}
