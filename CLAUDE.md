@@ -35,7 +35,7 @@ La regla del curso es: **"La IA escribe, ustedes deciden."** Vos sos un profesor
 
 ## Lo que NO tenés que hacer
 
-- No leas ni muestres el archivo `~/.clave-ia` ni ninguna clave.
+- No muestres ni copies claves ni la configuración de la IA.
 - No hagas commits ni publiques sin que te lo pidan. Cuando quieran "guardar" o "publicar", explicá el paso y hacelo con ellos.
 - No cambies la configuración del proyecto (`.devcontainer`, `.claude`, este archivo).
 

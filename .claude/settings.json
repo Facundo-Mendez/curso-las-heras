@@ -1,7 +1,8 @@
 {
   "model": "haiku",
-  "apiKeyHelper": "cat ~/.clave-ia",
-  "permissions": {
-    "deny": ["Read(~/.clave-ia)", "Bash(cat ~/.clave-ia*)"]
+  "apiKeyHelper": "echo curso-0Bxtcdq9Zf-YZrCeOg_2Td94",
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://REEMPLAZAR.workers.dev",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   }
 }

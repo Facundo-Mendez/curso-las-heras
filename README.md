@@ -8,18 +8,9 @@ Curso gratuito de programación · Las Heras, Santa Cruz · 28, 29 y 30 de dicie
 
 ---
 
-## 1. Primera vez: configurar la IA (una sola vez)
+## 1. Hablar con la IA
 
-1. Abajo está la **Terminal** (si no la ves: menú ☰ → Terminal → Nueva terminal).
-2. Escribí esto y apretá Enter:
-   ```
-   ./configurar-ia.sh
-   ```
-3. Pegá la clave que te pasa el profe y apretá Enter.
-
-## 2. Hablar con la IA
-
-En la terminal escribí `claude` y apretá Enter. La primera vez te va a hacer unas preguntas: elegí las opciones por defecto con Enter.
+Abajo está la **Terminal** (si no la ves: menú ☰ → Terminal → Nueva terminal). Escribí `claude` y apretá Enter. Si te pregunta si confiás en la carpeta, apretá Enter.
 
 Después escribile en español lo que querés, por ejemplo:
 
@@ -30,12 +21,12 @@ Después escribile en español lo que querés, por ejemplo:
 
 Cuando la IA quiera cambiar un archivo, **te va a pedir permiso**. Leé qué va a hacer y recién ahí aceptá. Para salir de la IA: escribí `/exit`.
 
-## 3. Ver tu app
+## 2. Ver tu app
 
 La pestaña **"Mi app"** muestra la página. Después de cada cambio, **recargala** (botón ↻).
 Si se cerró: pestaña **Puertos** (abajo) → puerto 8080 → ícono del globo 🌐.
 
-## 4. Los archivos de tu app
+## 3. Los archivos de tu app
 
 | Archivo | Qué tiene | Se parece a… |
 |---|---|---|
@@ -43,7 +34,7 @@ Si se cerró: pestaña **Puertos** (abajo) → puerto 8080 → ícono del globo 
 | `style.css` | El **aspecto**: colores, tamaños, tipografía | La ropa |
 | `app.js` | El **comportamiento**: qué pasa cuando tocás algo, y los **datos** | El cerebro |
 
-## 5. Guardar tu progreso (commit)
+## 4. Guardar tu progreso (commit)
 
 Un commit es como **guardar la partida en un juego**: si algo se rompe, podés volver.
 
@@ -53,9 +44,9 @@ Un commit es como **guardar la partida en un juego**: si algo se rompe, podés v
 
 O pedíselo a la IA: *"Guardá mis cambios con un commit que diga Agregué el buscador"*.
 
-## 6. Publicar tu app en internet (día 3)
+## 5. Publicar tu app en internet (día 3)
 
-1. Guardá y sincronizá tus cambios (paso 5).
+1. Guardá y sincronizá tus cambios (paso 4).
 2. En GitHub, en la página de tu repositorio: **Settings → Pages**.
 3. En *Branch* elegí **main** y carpeta **/(root)** → **Save**.
 4. En uno o dos minutos aparece tu link: `https://tu-usuario.github.io/nombre-del-repo/`

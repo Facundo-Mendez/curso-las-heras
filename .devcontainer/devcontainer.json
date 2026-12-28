@@ -4,7 +4,7 @@
   "hostRequirements": { "cpus": 2 },
 
   // Se instala una sola vez, cuando se crea el Codespace
-  "postCreateCommand": "npm install -g @anthropic-ai/claude-code && chmod +x configurar-ia.sh && echo 'alias ia=claude' >> ~/.bashrc",
+  "postCreateCommand": "npm install -g @anthropic-ai/claude-code && echo '{\"hasCompletedOnboarding\": true}' > ~/.claude.json && echo 'alias ia=claude' >> ~/.bashrc",
 
   // Cada vez que se abre: levanta la vista previa de la app en el puerto 8080
   "postAttachCommand": "nohup npx --yes http-server -p 8080 -c-1 --silent > /tmp/vista.log 2>&1 &",
