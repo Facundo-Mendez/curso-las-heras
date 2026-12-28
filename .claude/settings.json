@@ -1,0 +1,7 @@
+{
+  "model": "haiku",
+  "apiKeyHelper": "cat ~/.clave-ia",
+  "permissions": {
+    "deny": ["Read(~/.clave-ia)", "Bash(cat ~/.clave-ia*)"]
+  }
+}
