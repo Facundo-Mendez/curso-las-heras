@@ -10,7 +10,9 @@ Curso gratuito de programación · Las Heras, Santa Cruz · 28, 29 y 30 de dicie
 
 ## 1. Hablar con la IA
 
-Abajo está la **Terminal** (si no la ves: menú ☰ → Terminal → Nueva terminal). Escribí `claude` y apretá Enter. Si te pregunta si confiás en la carpeta, apretá Enter.
+Abrí el chat de **Claude**: tocá el ícono naranja de Claude ✱ (arriba a la derecha, sobre el archivo abierto, o en la barra de la izquierda). Se abre un panel para escribirle. Si te pregunta si confiás en la carpeta, aceptá.
+
+> También podés usarlo desde la **Terminal** de abajo: escribí `claude` y apretá Enter.
 
 Después escribile en español lo que querés, por ejemplo:
 
@@ -19,7 +21,7 @@ Después escribile en español lo que querés, por ejemplo:
 - *"Agregá un buscador arriba de los productos"*
 - *"No entiendo la línea 25 de app.js, explicámela"*
 
-Cuando la IA quiera cambiar un archivo, **te va a pedir permiso**. Leé qué va a hacer y recién ahí aceptá. Para salir de la IA: escribí `/exit`.
+Cuando la IA quiera cambiar un archivo, **te va a pedir permiso**. Leé qué va a hacer y recién ahí aceptá. Para empezar una conversación nueva, tocá el botón + del panel de Claude.
 
 ## 2. Ver tu app
 

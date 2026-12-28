@@ -1,6 +1,7 @@
 {
   "name": "Curso Las Heras · Mi primera app",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  // Imagen universal: GitHub ya la tiene guardada, así el Codespace arranca más rápido. Trae Node.js.
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "hostRequirements": { "cpus": 2 },
 
   // Se instala una sola vez, cuando se crea el Codespace
@@ -17,8 +18,19 @@
   "customizations": {
     "codespaces": { "openFiles": ["README.md", "index.html"] },
     "vscode": {
-      "extensions": ["MS-CEINTL.vscode-language-pack-es"],
+      "extensions": [
+        "MS-CEINTL.vscode-language-pack-es",
+        "anthropic.claude-code"
+      ],
       "settings": {
+        // Ocultar Copilot y el chat de IA de VS Code: en el curso usamos Claude
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "github.copilot.chat.enabled": false,
+
+        // Claude Code usa la configuración del curso (no hace falta iniciar sesión)
+        "claudeCode.disableLoginPrompt": true,
+
         "editor.fontSize": 16,
         "terminal.integrated.fontSize": 15,
         "editor.wordWrap": "on",
